@@ -1,0 +1,12 @@
+name: HalloweenEvent
+version: '1.0-SNAPSHOT'
+main: org.kilka.halloweenEvent.HalloweenEvent
+api-version: '1.21'
+prefix: HalloweenEvent
+authors: [ Kilka_v_HJIebe ]
+
+commands:
+  halloween:
+    description: Открыть меню хэллоуин ивента
+    usage: /halloween
+    aliases: [hw]
